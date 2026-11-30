@@ -1,44 +1,49 @@
 <div align="center">
 
-# Wang Builds · 阿王写工具
+# Wang Builds · Native & AI Systems Lab
 
-**拒绝臃肿环境与订阅绑架，专注纯原生、本地优先的硬核开源工具**
+**专注纯原生端侧工程、多账号隔离基础设施与 AI Agent 生产级工作流**  
+* focused on ultra-lightweight macOS/iOS native tools, isolated browser runtimes, and production MCP servers.*
 
-*Native, local-first, zero-subscription open-source developer & creator tools.*
-
-[![GitHub Org](https://img.shields.io/badge/GitHub-wang--builds-0f172a?style=for-the-badge&logo=github)](https://github.com/wang-builds)
+[![GitHub](https://img.shields.io/badge/GitHub-wang--builds-0f172a?style=for-the-badge&logo=github)](https://github.com/wang-builds)
 [![Homebrew Tap](https://img.shields.io/badge/Homebrew-wang--builds%2Ftap-fbb040?style=for-the-badge&logo=homebrew&logoColor=white)](https://github.com/wang-builds/homebrew-tap)
-[![License: MIT](https://img.shields.io/badge/Open_Source-MIT-10b981?style=for-the-badge)](https://github.com/wang-builds/cutword)
+[![Platform](https://img.shields.io/badge/macOS_%2F_iOS-Swift_6_%2B_MCP-2563eb?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/wang-builds/cutword)
+[![Contact](https://img.shields.io/badge/Email-a3152557994%40gmail.com-10b981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a3152557994@gmail.com)
 
 </div>
 
 ---
 
-## 旗舰开源项目
+## Core Engineering Releases (精选代表作)
 
-### ✂️ [CutWord · 剪字](https://github.com/wang-builds/cutword) — 像删 Word 文档一样剪口播视频（macOS 14+ 原生）
-
-- **极致轻量离线**：纯 Swift 6.2 调用系统内置离线语音引擎与 `AVFoundation` / `VideoToolbox`，**整个 `.dmg` 仅 `2.2 MB`**，0 Python、0 模型下载、0 API Key、断网即用，全面兼容 **macOS 14 / 15 / 26+**。
-- **声学 + 语义自动精剪**：16kHz PCM 扫描切除冷场气口（保留 `120ms` 自然呼吸留白 + `8ms` 防爆音淡入淡出），自动划除 `嗯/啊/那个/就是说` 口癖与「说错半句……不对重来……」NG 重录废句。
-- **三路零门槛导出**：一键直出 **逐字金色高亮胶囊字幕 MP4**、**纯净 MP4 + 校准 `.srt`（直拖免费版剪映 0 元套花字）** 或 **Final Cut Pro / 达芬奇 `FCPXML v1.10`**，内置 `cutword` 命令行与 AI Agent Skill。
+### 1. [CutWord · 剪字](https://github.com/wang-builds/cutword) — 2.2 MB Native On-Device Video Silence & Filler Cutter (`macOS 14+`)
+- **Zero-Dependency Native Engine**: Built in pure **Swift 6** on top of `AVFoundation`, `VideoToolbox`, and on-device speech recognition — **2.2 MB `.dmg`**, `0` Python runtime, `0` cloud upload.
+- **Acoustic + Lexical Precision**: Automatically trims dead air (preserving natural `120ms` breath room + `8ms` anti-pop crossfade), strips filler words (`嗯/啊/那个`), and exports burned-in MP4, calibrated `.srt`, or DaVinci/FCP `FCPXML v1.10`.
+- **Headless CLI & Agent Skill**: Ships with `cutword` CLI for unattended folder-watched batch rough-cuts for MCNs and creator studios.
 
 ```bash
 brew install --cask --no-quarantine wang-builds/tap/cutword
 ```
 
-👉 [**前往仓库查看演示与源码**](https://github.com/wang-builds/cutword) · [**直接下载 2.2 MB `.dmg` 安装包**](https://github.com/wang-builds/cutword/releases/latest)
+### 2. [ReplyRadar · 消息总管 v6.0](https://github.com/a3152557994-ship-it/tabpulse) — Multi-Account Cookie-Isolated Inbox & Offscreen AI MCP Runtime
+- **Hardware-Bound Session Isolation**: Native macOS (`.dmg`) + Android (`.apk`) container workspace isolating **86+ platforms** with hardware-UUID `AES-256-GCM` encrypted cookie vaults (zero cross-account association).
+- **0-Token Event-Driven MCP**: Headless background WebView worker (`tpb` CLI & `replyradar` MCP Server) + Cloudflare Workers `Ed25519` offline license gateway.
+
+### 3. Production iOS Apps on Apple App Store (174 Regions)
+- End-to-end Swift / StoreKit 2 / Live Activity / On-Device Vision commercial apps live on the App Store, including [**WaitCam**](https://a3152557994-ship-it.github.io/waitcam/) (Dynamic Island 12h film camera) and [**PureScan**](https://apps.apple.com/us/app/id6837347918) (0.3s offline ingredient OCR scanner).
 
 ---
 
-## 我们的三个工程原则
+## Engineering Stack
 
-1. **100% 本地优先（On-Device First）**：音视频与隐私数据全程留在本机芯片处理，不强制注册、不上传云端。
-2. **零环境负担、零订阅刺客**：能用系统原生算力 `2 MB` 解决的事，绝不让用户装 `3 GB` 依赖或按月付费解锁基础功能。
-3. **欢迎实测与二创分享**：所有公开项目均采用 MIT 协议，内置开箱实测样片，欢迎 **B站、抖音、小红书、YouTube** 创作者自由录屏评测或提 Issue 共建。
+- **Native & Client**: Swift 6, AppKit / SwiftUI, AVFoundation, Vision, StoreKit 2, Live Activities, Android Kotlin
+- **AI Agent & Automation**: Model Context Protocol (MCP), Playwright / Chromium CDP, Headless Workflow CLI
+- **Edge & Infrastructure**: Cloudflare Workers, Durable Objects, WebCrypto `Ed25519`, SQLite, Webhook Licensing
 
 ---
 
-## 🤝 商务合作与企业定制开发
+## Collaboration & Custom Engineering (技术合作与岗位交流)
 
-承接 **macOS / iOS 原生音视频工作流、批量口播自动化粗剪系统、AI Agent 本地优先工具** 企业私有化定制与商务合作：  
-📬 **直联邮箱**：`a3152557994@gmail.com`（来信注明「GitHub 合作」）
+Open to **AI Application / Agent Engineering roles (Remote or Onsite)** and **focused B2B custom tool delivery** (unattended video rough-cut pipelines, multi-account isolated customer-support workspaces, internal RPA/MCP automation):
+
+- 📬 **Email**: `a3152557994@gmail.com`
