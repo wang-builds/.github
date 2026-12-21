@@ -2,7 +2,11 @@
 
 我做的工具用来核对订单、检查文档和剪辑口播。下面三个例子都可以先看样例，再决定是否需要定制或培训。
 
-## 订单里有三行，仓库应该发几件？
+## 都是 8 件，为什么还会少发？
+
+[打开订单和发货明细](https://wang-builds.github.io/crossflow-agent/check.html)。模拟订单 A-031 少一盏灯，A-032 多一盏，A-033 分两个包裹发出。点开每一行看原表位置，再切到修正后的结果。可复制两张脱敏表格到浏览器中直接核对。
+
+### 同一笔订单重复导入会怎样？
 
 [打开 CrossFlow](https://wang-builds.github.io/crossflow-agent/) → 点击「试算同一订单的两件商品」→ 点击「再导入其中一行」。
 
@@ -14,11 +18,11 @@
 
 [剪字 CutWord](https://github.com/wang-builds/cutword) 在 Apple Silicon Mac 上处理口播。[合成样例](https://github.com/wang-builds/cutword/blob/main/docs/sample/README.md)里，22.5 秒原片剪到 13.2 秒，输出 6 条字幕。可以先看删掉了哪一句，再核对最后一条字幕的结束时间。
 
-[试做交付与验收](https://github.com/wang-builds/cutword/blob/main/docs/sample/pilot.md) · [English](https://github.com/wang-builds/cutword/blob/main/README.en.md)
+[对照四处容易误剪的位置](https://github.com/wang-builds/cutword/blob/main/docs/sample/speech.md) · [试做交付与验收](https://github.com/wang-builds/cutword/blob/main/docs/sample/pilot.md) · [English](https://github.com/wang-builds/cutword/blob/main/README.en.md)
 
 ## 合同里的金额和合计对得上吗？
 
-在 [DocAudit 演示页](https://wang-builds.github.io/docaudit-agent/) 切换问题样本和正常样本，核对标出的金额、日期和表格。自动提示只用于初筛，结论由经办人复核。[阅读实现与合成测试集](https://github.com/wang-builds/docaudit-agent)
+[两组小计都对，为什么总计错了？](https://wang-builds.github.io/docaudit-agent/#totals) 核对 100 和 20 两组明细，比较总计为 999 和 120 时的提示。自动提示只用于初筛，结论由经办人复核。[阅读实现与合成测试集](https://github.com/wang-builds/docaudit-agent)
 
 ## 求职与合作
 
