@@ -1,33 +1,25 @@
-# Wang Builds · 贺洋
+# Wang Builds
 
-我做的工具用来核对订单、检查文档和剪辑口播。下面三个例子都可以先看样例，再决定是否需要定制或培训。
+这里放的是我做的几个小工具。我叫[贺洋](https://github.com/a3152557994-ship-it)，做过软件部署和用户培训。
 
-## 都是 8 件，为什么还会少发？
+### [剪字 · 在 Mac 上按文字剪口播](https://github.com/wang-builds/cutword)
 
-[打开订单和发货明细](https://wang-builds.github.io/crossflow-agent/check.html)。模拟订单 A-031 少一盏灯，A-032 多一盏，A-033 分两个包裹发出。点开每一行看原表位置，再切到修正后的结果。可复制两张脱敏表格到浏览器中直接核对。
+说错后重录的前半句可以删，演讲里反复强调的那句话却要留。我用一段演讲查了四处误剪，把[前后对照和时间点](https://github.com/wang-builds/cutword/blob/main/docs/sample/speech.md)记了下来。修正在 [1.1.1 预览版](https://github.com/wang-builds/cutword/releases/tag/v1.1.1-rc.1)里。预览版未经苹果公证，系统可能拦截。
 
-### 同一笔订单重复导入会怎样？
+### [发货核对 · 对照订单和仓库的两张表](https://wang-builds.github.io/crossflow-agent/check.html)
 
-[打开 CrossFlow](https://wang-builds.github.io/crossflow-agent/) → 点击「试算同一订单的两件商品」→ 点击「再导入其中一行」。
+样例里，一位顾客少了一盏灯，另一位多了一盏。只看总数就会漏掉。点开差异能追到原表行号，再去核实是不是拆包或补发。
 
-灯 100 美元，扩展坞 60 美元。重复导入灯的明细后，合计仍应是 160 美元。原始记录保留，操作员再对照订单行、发货批次和运单决定怎么处理。
+[查看代码和样表](https://github.com/wang-builds/crossflow-agent) · [看一页操作说明](https://github.com/a3152557994-ship-it/a3152557994-ship-it/blob/main/crossflow/training.pdf)
 
-[查看样本和复核方法](https://github.com/wang-builds/crossflow-agent) · [一页培训材料](https://github.com/a3152557994-ship-it/a3152557994-ship-it/blob/main/crossflow/training.pdf)
+### [文档核查 · 找出 Word 报价表里的算术错误](https://wang-builds.github.io/docaudit-agent/#totals)
 
-## 口播重录后，字幕还对得上吗？
+模拟报价单里两组小计都对，最后一行总计却错了。试着把 999 改回 120，看看提示会不会消失。[查看核查规则和测试样本](https://github.com/wang-builds/docaudit-agent)
 
-[剪字 CutWord](https://github.com/wang-builds/cutword) 在 Apple Silicon Mac 上处理口播。[合成样例](https://github.com/wang-builds/cutword/blob/main/docs/sample/README.md)里，22.5 秒原片剪到 13.2 秒，输出 6 条字幕。可以先看删掉了哪一句，再核对最后一条字幕的结束时间。
+### 有个现成流程想改？
 
-[对照四处容易误剪的位置](https://github.com/wang-builds/cutword/blob/main/docs/sample/speech.md) · [试做交付与验收](https://github.com/wang-builds/cutword/blob/main/docs/sample/pilot.md) · [English](https://github.com/wang-builds/cutword/blob/main/README.en.md)
+可以从一张差异表或一条带字幕的粗剪开始。先告诉我现在怎么做、希望省掉哪一步。我会先和你确认做法、费用和交期，不用先发客户资料或原片。
 
-## 合同里的金额和合计对得上吗？
+[给贺洋发邮件](mailto:a3152557994@gmail.com?subject=工具定制与培训) · [软件实施和培训案例](https://wang-builds.github.io/portfolio/work/#launch) · [全部作品](https://wang-builds.github.io/portfolio/)
 
-[两组小计都对，为什么总计错了？](https://wang-builds.github.io/docaudit-agent/#totals) 核对 100 和 20 两组明细，比较总计为 999 和 120 时的提示。自动提示只用于初筛，结论由经办人复核。[阅读实现与合成测试集](https://github.com/wang-builds/docaudit-agent)
-
-## 求职与合作
-
-我在寻找软件实施、客户培训、技术服务岗位，也接受订单核对和口播粗剪的付费试做咨询。初次联系请描述场景和期望结果，无需发送客户数据或未发布素材。
-
-[作品集](https://wang-builds.github.io/portfolio/) · [个人主页](https://github.com/a3152557994-ship-it) · [邮件联系](mailto:a3152557994@gmail.com?subject=Wang%20Builds)
-
-Open to implementation and training roles. For a paid pilot, describe one recurring problem and how you would check the result. Please keep customer files private.
+I’m Yang He. I build tools for spoken video editing and order checks. For a project or a software support role, email [a3152557994@gmail.com](mailto:a3152557994@gmail.com).
